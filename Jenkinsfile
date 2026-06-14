@@ -3,12 +3,6 @@ pipeline {
 
     stages {
 
-        stage('Clone') {
-            steps {
-                git 'https://github.com/Mohteshim-max/employee-app.git'
-            }
-        }
-
         stage('Build Image') {
             steps {
                 sh 'docker build -t employee-app .'
