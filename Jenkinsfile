@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone') {
             steps {
-                git 'https://github.com/YOUR_GITHUB_USERNAME/employee-app.git'
+                git 'https://github.com/Mohteshim-max/employee-app.git'
             }
         }
 
